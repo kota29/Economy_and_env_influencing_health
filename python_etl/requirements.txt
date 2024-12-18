@@ -1,0 +1,16 @@
+pandas
+numpy
+requests
+sqlalchemy
+psycopg2-binary
+pymongo
+dash
+dash-bootstrap-components
+plotly
+matplotlib
+seaborn
+scipy
+dagster
+dagit
+python-dotenv
+lxml
